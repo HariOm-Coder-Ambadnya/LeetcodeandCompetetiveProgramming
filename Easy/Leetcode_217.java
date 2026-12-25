@@ -1,18 +1,18 @@
-package Easy;
-import java.util.HashSet;
+// package Easy;
+// import java.util.HashSet;
 
-class Solution {
-    public boolean Leetcode_217(int[] nums) {
+// class Solution {
+//     public boolean Leetcode_217(int[] nums) {
 
-        HashSet<Integer> seennumber = new HashSet<>();
+//         HashSet<Integer> seennumber = new HashSet<>();
 
-        for (int num : nums) {
-            if (seennumber.contains(num)) {
-                return true;
-            }
-            seennumber.add(num);
-        }
+//         for (int num : nums) {
+//             if (seennumber.contains(num)) {
+//                 return true;
+//             }
+//             seennumber.add(num);
+//         }
 
-        return false;
-    }
-}
+//         return false;
+//     }
+// }
