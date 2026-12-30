@@ -20,10 +20,12 @@
                     current++;
                     length++;
                 }
-                lcs = Math.max(lcs, length);kllllllllllllll
+                lcs = Math.max(lcs, length);
             }
 
         }
         return lcs;
+ 
     }
+    
 }
